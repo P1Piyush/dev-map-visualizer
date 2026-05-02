@@ -1,0 +1,20 @@
+{
+  "name": "dev-map-visualizer",
+  "version": "1.0.0",
+  "description": "Visualize your project's disk usage and structure in a beautiful terminal map.",
+  "main": "index.js",
+  "bin": {
+    "dev-map": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["disk", "visualizer", "cli", "devtool", "vibe"],
+  "author": "P1Piyush",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "filesize": "^10.1.0"
+  }
+}
